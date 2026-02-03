@@ -9,3 +9,10 @@ build/
 .idea/
 
 *.log
+
+venv/
+__pycache__/
+*.pyc
+
+
+*.sqlite3
